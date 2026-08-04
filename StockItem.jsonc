@@ -1,0 +1,58 @@
+{
+  "name": "StockItem",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Item name"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "gown",
+        "mens_suit",
+        "accessories"
+      ],
+      "default": "gown"
+    },
+    "sku": {
+      "type": "string",
+      "description": "Stock keeping unit / code"
+    },
+    "size": {
+      "type": "string",
+      "description": "Size (e.g. S, M, L, XL, Free Size)"
+    },
+    "color": {
+      "type": "string",
+      "description": "Color"
+    },
+    "quantity": {
+      "type": "number",
+      "description": "Quantity in stock",
+      "default": 0
+    },
+    "unit_price": {
+      "type": "number",
+      "description": "Unit price / value (MYR)",
+      "default": 0
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "in_stock",
+        "low_stock",
+        "out_of_stock"
+      ],
+      "default": "in_stock"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes"
+    }
+  },
+  "required": [
+    "name",
+    "category"
+  ]
+}

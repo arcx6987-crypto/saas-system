@@ -1,0 +1,29 @@
+{
+  "name": "ExpenseLimit",
+  "type": "object",
+  "properties": {
+    "category": {
+      "type": "string",
+      "enum": [
+        "utilities",
+        "rent",
+        "payroll",
+        "supplies",
+        "marketing",
+        "transportation",
+        "maintenance",
+        "software",
+        "other"
+      ],
+      "description": "Expense category"
+    },
+    "monthly_limit": {
+      "type": "number",
+      "description": "Monthly spending limit (MYR)"
+    }
+  },
+  "required": [
+    "category",
+    "monthly_limit"
+  ]
+}

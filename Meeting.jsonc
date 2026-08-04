@@ -1,0 +1,51 @@
+{
+  "name": "Meeting",
+  "type": "object",
+  "properties": {
+    "client_name": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "time": {
+      "type": "string",
+      "description": "Meeting time (e.g. 14:00)"
+    },
+    "location": {
+      "type": "string"
+    },
+    "project": {
+      "type": "string",
+      "description": "Associated project"
+    },
+    "attendees": {
+      "type": "string",
+      "description": "Comma-separated attendee names"
+    },
+    "agenda": {
+      "type": "string",
+      "description": "Meeting agenda"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "scheduled",
+        "completed",
+        "cancelled"
+      ],
+      "default": "scheduled"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "title",
+    "date"
+  ]
+}

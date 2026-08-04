@@ -1,0 +1,55 @@
+{
+  "name": "Client",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Company/Client name"
+    },
+    "contact_person": {
+      "type": "string",
+      "description": "Contact person name"
+    },
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number"
+    },
+    "wechat_id": {
+      "type": "string",
+      "description": "WeChat ID"
+    },
+    "address": {
+      "type": "string",
+      "description": "Business address"
+    },
+    "wedding_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Wedding date"
+    },
+    "budget": {
+      "type": "number",
+      "description": "Total budget"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "completed",
+        "potential"
+      ],
+      "default": "potential"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

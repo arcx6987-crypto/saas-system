@@ -1,0 +1,71 @@
+{
+  "name": "Expense",
+  "type": "object",
+  "properties": {
+    "description": {
+      "type": "string",
+      "description": "Expense description"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "utilities",
+        "rent",
+        "payroll",
+        "supplies",
+        "marketing",
+        "transportation",
+        "maintenance",
+        "software",
+        "other"
+      ],
+      "default": "other"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Expense amount (MYR)"
+    },
+    "payment_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date expense was incurred or paid"
+    },
+    "vendor": {
+      "type": "string",
+      "description": "Supplier / vendor name"
+    },
+    "payment_method": {
+      "type": "string",
+      "enum": [
+        "cash",
+        "bank_transfer",
+        "credit_card",
+        "check",
+        "online"
+      ],
+      "default": "bank_transfer"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "paid",
+        "pending",
+        "overdue"
+      ],
+      "default": "pending"
+    },
+    "recurring": {
+      "type": "boolean",
+      "description": "Whether this is a recurring monthly expense",
+      "default": false
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes"
+    }
+  },
+  "required": [
+    "description",
+    "amount"
+  ]
+}

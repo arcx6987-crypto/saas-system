@@ -1,0 +1,184 @@
+{
+  "name": "Payslip",
+  "type": "object",
+  "properties": {
+    "employee_name": {
+      "type": "string",
+      "description": "Employee full name"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "description": "Employee email"
+    },
+    "employee_id": {
+      "type": "string",
+      "description": "Employee ID"
+    },
+    "department": {
+      "type": "string",
+      "description": "Department"
+    },
+    "nric": {
+      "type": "string",
+      "description": "NRIC / IC number"
+    },
+    "designation": {
+      "type": "string",
+      "description": "Job title / designation"
+    },
+    "contact_no": {
+      "type": "string",
+      "description": "Contact number"
+    },
+    "pay_period": {
+      "type": "string",
+      "description": "Pay period (e.g. July 2026)"
+    },
+    "pay_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of payment"
+    },
+    "basic_salary": {
+      "type": "number",
+      "description": "Basic monthly salary (MYR)"
+    },
+    "bonus": {
+      "type": "number",
+      "description": "Bonus (MYR)",
+      "default": 0
+    },
+    "allowance": {
+      "type": "number",
+      "description": "Allowance (MYR)",
+      "default": 0
+    },
+    "overtime": {
+      "type": "number",
+      "description": "Overtime pay (MYR)",
+      "default": 0
+    },
+    "kwsp_amount": {
+      "type": "number",
+      "description": "Employee EPF deduction (MYR)",
+      "default": 0
+    },
+    "perkeso_amount": {
+      "type": "number",
+      "description": "Employee SOCSO deduction (MYR)",
+      "default": 0
+    },
+    "eis_amount": {
+      "type": "number",
+      "description": "Employee EIS deduction (MYR)",
+      "default": 0
+    },
+    "pcb_amount": {
+      "type": "number",
+      "description": "PCB monthly tax deduction (MYR)",
+      "default": 0
+    },
+    "other_deductions": {
+      "type": "number",
+      "description": "Other deductions (MYR)",
+      "default": 0
+    },
+    "epf_enabled": {
+      "type": "boolean",
+      "description": "EPF deduction toggle",
+      "default": true
+    },
+    "socso_enabled": {
+      "type": "boolean",
+      "description": "SOCSO deduction toggle",
+      "default": true
+    },
+    "eis_enabled": {
+      "type": "boolean",
+      "description": "EIS deduction toggle",
+      "default": true
+    },
+    "pcb_enabled": {
+      "type": "boolean",
+      "description": "PCB deduction toggle",
+      "default": true
+    },
+    "employer_epf": {
+      "type": "number",
+      "description": "Employer EPF contribution (MYR)",
+      "default": 0
+    },
+    "employer_socso": {
+      "type": "number",
+      "description": "Employer SOCSO contribution (MYR)",
+      "default": 0
+    },
+    "employer_eis": {
+      "type": "number",
+      "description": "Employer EIS contribution (MYR)",
+      "default": 0
+    },
+    "employer_epf_enabled": {
+      "type": "boolean",
+      "description": "Employer EPF toggle",
+      "default": true
+    },
+    "employer_socso_enabled": {
+      "type": "boolean",
+      "description": "Employer SOCSO toggle",
+      "default": true
+    },
+    "employer_eis_enabled": {
+      "type": "boolean",
+      "description": "Employer EIS toggle",
+      "default": true
+    },
+    "gross_salary": {
+      "type": "number",
+      "description": "Total earnings"
+    },
+    "total_deductions": {
+      "type": "number",
+      "description": "Total deductions"
+    },
+    "net_salary": {
+      "type": "number",
+      "description": "Net pay after deductions (MYR)"
+    },
+    "kwsp_rate": {
+      "type": "number",
+      "description": "EPF rate applied (%)",
+      "default": 11
+    },
+    "company_name": {
+      "type": "string",
+      "description": "Company name shown on payslip"
+    },
+    "company_address": {
+      "type": "string",
+      "description": "Company address shown on payslip"
+    },
+    "company_logo": {
+      "type": "string",
+      "description": "Company logo URL"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Remarks"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "approved",
+        "paid"
+      ],
+      "default": "draft"
+    }
+  },
+  "required": [
+    "employee_name",
+    "basic_salary"
+  ]
+}

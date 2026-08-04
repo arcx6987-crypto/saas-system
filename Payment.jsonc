@@ -1,0 +1,54 @@
+{
+  "name": "Payment",
+  "type": "object",
+  "properties": {
+    "client_name": {
+      "type": "string"
+    },
+    "invoice_number": {
+      "type": "string"
+    },
+    "reference_number": {
+      "type": "string",
+      "description": "Payment reference number"
+    },
+    "project": {
+      "type": "string",
+      "description": "Associated project"
+    },
+    "amount": {
+      "type": "number"
+    },
+    "payment_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "payment_method": {
+      "type": "string",
+      "enum": [
+        "cash",
+        "bank_transfer",
+        "credit_card",
+        "check",
+        "online"
+      ],
+      "default": "bank_transfer"
+    },
+    "payment_type": {
+      "type": "string",
+      "enum": [
+        "full_payment",
+        "partial_payment",
+        "deposit"
+      ],
+      "default": "full_payment"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "client_name",
+    "amount"
+  ]
+}

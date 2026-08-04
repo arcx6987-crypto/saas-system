@@ -1,0 +1,160 @@
+{
+  "name": "Quotation",
+  "type": "object",
+  "properties": {
+    "client_name": {
+      "type": "string"
+    },
+    "bride_name": {
+      "type": "string",
+      "description": "Bride full name"
+    },
+    "groom_name": {
+      "type": "string",
+      "description": "Groom full name"
+    },
+    "contact_number": {
+      "type": "string",
+      "description": "Customer contact number"
+    },
+    "email": {
+      "type": "string",
+      "description": "Customer email"
+    },
+    "wedding_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Wedding / event date"
+    },
+    "event_time": {
+      "type": "string",
+      "description": "Event time"
+    },
+    "venue": {
+      "type": "string",
+      "description": "Event venue"
+    },
+    "event_type": {
+      "type": "string",
+      "description": "Type of event"
+    },
+    "quotation_number": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "description": "Quotation title"
+    },
+    "logo_brand": {
+      "type": "string",
+      "description": "Logo/brand label"
+    },
+    "project": {
+      "type": "string",
+      "description": "Associated project"
+    },
+    "currency": {
+      "type": "string",
+      "description": "Currency code"
+    },
+    "salesperson": {
+      "type": "string",
+      "description": "Sales consultant name"
+    },
+    "payment_terms": {
+      "type": "string",
+      "description": "Payment terms"
+    },
+    "terms_conditions": {
+      "type": "string",
+      "description": "Terms & conditions text"
+    },
+    "terms_template": {
+      "type": "string",
+      "description": "Predefined terms template name"
+    },
+    "line_items": {
+      "type": "string",
+      "description": "Line items JSON"
+    },
+    "subtotal": {
+      "type": "number",
+      "description": "Subtotal amount"
+    },
+    "discount": {
+      "type": "number",
+      "description": "Discount percentage"
+    },
+    "tax": {
+      "type": "number",
+      "description": "SST percentage"
+    },
+    "total_amount": {
+      "type": "number",
+      "description": "Grand total amount"
+    },
+    "deposit_percentage": {
+      "type": "number",
+      "description": "Deposit required percentage"
+    },
+    "balance_due": {
+      "type": "number",
+      "description": "Remaining balance"
+    },
+    "bank_name": {
+      "type": "string",
+      "description": "Bank name"
+    },
+    "account_name": {
+      "type": "string",
+      "description": "Bank account name"
+    },
+    "account_number": {
+      "type": "string",
+      "description": "Bank account number"
+    },
+    "duitnow_qr": {
+      "type": "string",
+      "description": "DuitNow QR image URL"
+    },
+    "linked_docs": {
+      "type": "string",
+      "description": "Linked document reference"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Notes"
+    },
+    "custom_remark": {
+      "type": "string",
+      "description": "Custom remarks"
+    },
+    "payment_lines": {
+      "type": "string",
+      "description": "Payment lines JSON"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "sent",
+        "accepted",
+        "rejected",
+        "expired"
+      ],
+      "default": "draft"
+    },
+    "issued_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "valid_until": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "client_name",
+    "total_amount"
+  ]
+}

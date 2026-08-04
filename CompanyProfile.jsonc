@@ -1,0 +1,119 @@
+{
+  "name": "CompanyProfile",
+  "type": "object",
+  "properties": {
+    "brand_name": {
+      "type": "string",
+      "description": "Brand identifier (e.g. Sino Max, VL Bridal, Max Grand)"
+    },
+    "company_name": {
+      "type": "string",
+      "description": "Full legal company name"
+    },
+    "logo_url": {
+      "type": "string",
+      "description": "Company logo image URL"
+    },
+    "business_registration_number": {
+      "type": "string",
+      "description": "SSM business registration number"
+    },
+    "business_type": {
+      "type": "string",
+      "description": "Type of business entity"
+    },
+    "address_line_1": {
+      "type": "string",
+      "description": "Address line 1"
+    },
+    "address_line_2": {
+      "type": "string",
+      "description": "Address line 2"
+    },
+    "postcode": {
+      "type": "string",
+      "description": "Postal code"
+    },
+    "city": {
+      "type": "string",
+      "description": "City"
+    },
+    "state": {
+      "type": "string",
+      "description": "State"
+    },
+    "country": {
+      "type": "string",
+      "description": "Country"
+    },
+    "address": {
+      "type": "string",
+      "description": "Legacy full address (fallback)"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Office phone number"
+    },
+    "mobile_number": {
+      "type": "string",
+      "description": "Mobile phone number"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "description": "Contact email"
+    },
+    "website": {
+      "type": "string",
+      "description": "Website URL"
+    },
+    "facebook": {
+      "type": "string",
+      "description": "Facebook page URL"
+    },
+    "instagram": {
+      "type": "string",
+      "description": "Instagram handle"
+    },
+    "tiktok": {
+      "type": "string",
+      "description": "TikTok handle"
+    },
+    "default_currency": {
+      "type": "string",
+      "description": "Default currency code"
+    },
+    "tax_number": {
+      "type": "string",
+      "description": "Tax number (optional)"
+    },
+    "sst_number": {
+      "type": "string",
+      "description": "SST number (optional)"
+    },
+    "show_logo": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show company logo on documents"
+    },
+    "show_registration_number": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show SSM registration number on documents"
+    },
+    "show_website": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show website on documents"
+    },
+    "show_social_media": {
+      "type": "boolean",
+      "default": false,
+      "description": "Show social media on documents"
+    }
+  },
+  "required": [
+    "brand_name",
+    "company_name"
+  ]
+}
